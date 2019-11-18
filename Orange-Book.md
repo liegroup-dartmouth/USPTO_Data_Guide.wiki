@@ -1,0 +1,1 @@
+Formally known as _Approved Drug Products With Therapeutic Equivalence Evaluations_, the USPTO Orange Book lists products approved for safety by the Food and Drug Administration (FDA). The full description of the Orange Book is available from the FDA on [their website](https://www.fda.gov/drugs/development-approval-process-drugs/orange-book-preface). 
