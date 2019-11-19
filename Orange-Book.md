@@ -35,7 +35,7 @@ The three records in Table 1 would be digitized as in Table 2. The key variables
 
 ## FDA_patent_use_codes.dta
 
-This file includes three variables: edition, use\_code, and use\_code\_desc. The variables edition and use\_code are the key variables that can be used to link this file to the [FDA_drug_patents.dta](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book/_edit#fda_drug_patentsdta) file in order to interpret the use\_codes.
+This file includes three variables: edition, use\_code, and use\_code\_desc. The variables edition and use\_code are the key variables that can be used to link this file to the [FDA_drug_patents.dta](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book/fda_drug_patentsdta) file in order to interpret the use\_codes.
 
 ## FDA_drug_exclusivity.dta
 
