@@ -1,3 +1,3 @@
 [This should probably be a table of contents for all our datasets. Could also have links to important reference sources, EG USPTO website, etc.]
 
-* [FDA Orange Book](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book)&mdash;Formally known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, the Food and Drug Administration's _Orange Book_ lists patent and exclusivity information for products approved for safety by the FDA.
+* [FDA Orange Book](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book)&mdash;Formally known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, the Food and Drug Administration's _Orange Book_ lists patent and exclusivity information for products approved on the basis of safety and effectiveness by the FDA.
