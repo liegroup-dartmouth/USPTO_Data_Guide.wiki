@@ -24,7 +24,7 @@ test
 
 The below table, found on page ADA 52 of the 2010 _Orange Book_, is an example of the information available in the Orange Book for the drug Avodart. The data includes the drug's application number (''N021319''), product number (''01''), active ingredient(s) (''Dutasteride''), and trade name (''Avodart''). Under the identifying information are listed three patents active in 2010 when the table was published, along with their expiration dates and any relevant patent codes. The meanings of these codes are available in [FDA_patent_use_codes.dta](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#fda_patent_use_codesdta). 
 
-The three records in Table 1 would be digitized as in Table 2. The key variables are marked with asterisks: edition, application\_number, product\_number, patent\_number, use\_code, and ped\_extension. The first four--edition, application\_number, product\_number, and patent\_number--identify a patent associated with a particular drug in a particular _Orange Book_edition. The variable use\_code is also needed to identify an observation, as sometimes a patent may have more than one code. Similarly, ped\_extension is needed to uniquely identify an observation as a patent may be listed both with and without a pediatric extension. 
+The three records in Table 1 would be digitized as in Table 2. The key variables are marked with asterisks: edition, application\_number, product\_number, patent\_number, use\_code, and ped\_extension. The first four--edition, application\_number, product\_number, and patent\_number--identify a patent associated with a particular drug in a particular _Orange Book_ edition. The variable use\_code is also needed to identify an observation, as sometimes a patent may have more than one code. Similarly, ped\_extension is needed to uniquely identify an observation as a patent may be listed both with and without a pediatric extension. 
 
 ### Table 2
 |edition*|active\_ingredient|trade\_name|application\_type|application\_number*|product\_number*|patent\_number*|use\_code*|ped\_extension*|patent\_expiration|DS|DP|delist\_requested|
@@ -57,7 +57,7 @@ This file includes three variables: edition, exclusivity\_code, and exclusivity\
 
 Contains the final .dta files, as well as all code and intermediate files necessary for their creation. Contains several subfolders:
 * /scripts/ contains create_final_data.do, the master .do file used to create the clean data sets, as well as its log file, create_final_data.log. Script was written for Stata 15 running on a Linux operating system.
-* /corrected_discrepancies_excel/ contains hand-entered corrections made during data construction. Detailed descriptions of each file are available below in [Hand Corrections](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book/_edit#hand-corrections).
+* /corrected_discrepancies_excel/ contains hand-entered corrections made during data construction. Detailed descriptions of each file are available below in [Hand Corrections](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#hand-corrections).
 * /temp/, /txt/, and /exported_discrepancies_excel/ are auxiliary folders created during the program's run. They can be deleted after the process terminates, but are left here for the sake of completeness.
 
 Available both as [individual files](https://data.nber.org/fda/orange-book/historical/1986-2016/4_clean_tables_stata/) and [a single zip archive](https://data.nber.org/fda/orange-book/historical/1986-2016/4_clean_tables_stata.zip)
