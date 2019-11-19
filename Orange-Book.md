@@ -14,7 +14,7 @@ This data set contains four data files intended for external use. All four files
 
 |APPL/PROD NO|PATENT NO|PATENT EXPIRATION DATE|PATENT CODES|PATENT DELIST REQUESTED|EXCLUSIVITY CODE(S)|EXCLUSIVITY EXPIRATION DATE|
 |---|---|---|---|---|---|---|
-|**DUTASTERIDE - AVODART**| | | | | | |
+|<u>**DUTASTERIDE - AVODART**</u>| | | | | | |
 |N021319 001|5565467|Nov 20, 2015|DS DP||I-565|Jun 19, 2011|
 | |5846976|Sep 17, 2013|U-476||||
 | |5998427|Sep 17, 2013|DS DP U-477||||
