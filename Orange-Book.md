@@ -1,7 +1,7 @@
 # Overview
-Formally known as _Approved Drug Products With Therapeutic Equivalence Evaluations_, the USPTO Orange Book lists products approved for safety by the Food and Drug Administration (FDA). The files below contain patent and exclusivity tables for years 1985&ndash;2016 (no Orange Book was published in 1986). PDF versions of the Orange Books were obtained via a Freedom of Information Act (FOIA) request, and data from these PDF files was either hand-entered or parsed to create digital files. 
+Formally known as _Approved Drug Products With Therapeutic Equivalence Evaluations_, the USPTO Orange Book lists products approved on the basis of safety and effectiveness by the Food and Drug Administration (FDA). The files below contain patent and exclusivity tables for years 1985&ndash;2016 (no Orange Book was published in 1986). PDF versions of the Orange Books were obtained via a Freedom of Information Act (FOIA) request, and data from these PDF files was either hand-entered or parsed to create digital files. 
 
-The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/people/heidi-williams). Digitization of this data was supported by NIH P01AG005842, Project 8 and NIH R24 AG048059. It is requested work using this data acknowledges this support.
+The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/people/heidi-williams). Digitization of this data was supported by NIH P01AG005842, Project 8 and NIH R24 AG048059. It is requested that work using this data acknowledges this support.
 
 # Related Publications
 [Hemphill, C. Scott](https://its.law.nyu.edu/facultyprofiles/index.cfm?fuseaction=profile.overview&personid=40904), and [Bhaven N. Sampat](https://www.mailman.columbia.edu/people/our-faculty/bns3). "Evergreening, patent challenges, and effective market life in pharmaceuticals." _Journal of Health Economics_ 31.2 (2012): 327&ndash;339.<sup>[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167629612000057)</sup>
@@ -18,7 +18,6 @@ This data set contains four data files intended for external use. All four files
 |N021319 001|5565467|Nov 20, 2015|DS DP||I-565|Jun 19, 2011|
 | |5846976|Sep 17, 2013|U-476||||
 | |5998427|Sep 17, 2013|DS DP U-477||||
-test
 
 ## FDA_drug_patents.dta
 
