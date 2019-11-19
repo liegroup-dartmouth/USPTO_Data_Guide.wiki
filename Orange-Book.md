@@ -8,7 +8,7 @@ The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/
 
 # Data Files
 
-This data set contains four data files intended for external use. All four files are located in the [Clean Data Files](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book/_edit#clean-data-files) section of the directory. As an example, we have reproduced a table from the Orange Book in Table 1 which we will reference throughout this section.
+This data set contains four data files intended for external use. All four files are located in the [Clean Data Files](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#clean-data-files) section of the directory. As an example, we have reproduced a table from the Orange Book in Table 1 which we will reference throughout this section.
 
 ### Table 1
 
@@ -22,7 +22,7 @@ test
 
 ## FDA_drug_patents.dta
 
-The below table, found on page ADA 52 of the 2010 _Orange Book_, is an example of the information available in the Orange Book for the drug Avodart. The data includes the drug's application number (''N021319''), product number (''01''), active ingredient(s) (''Dutasteride''), and trade name (''Avodart''). Under the identifying information are listed three patents active in 2010 when the table was published, along with their expiration dates and any relevant patent codes. The meanings of these codes are available in [FDA_patent_use_codes.dta](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book/_edit#fda_patent_use_codesdta). 
+The below table, found on page ADA 52 of the 2010 _Orange Book_, is an example of the information available in the Orange Book for the drug Avodart. The data includes the drug's application number (''N021319''), product number (''01''), active ingredient(s) (''Dutasteride''), and trade name (''Avodart''). Under the identifying information are listed three patents active in 2010 when the table was published, along with their expiration dates and any relevant patent codes. The meanings of these codes are available in [FDA_patent_use_codes.dta](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#fda_patent_use_codesdta). 
 
 The three records in Table 1 would be digitized as in Table 2. The key variables are marked with asterisks: edition, application\_number, product\_number, patent\_number, use\_code, and ped\_extension. The first four--edition, application\_number, product\_number, and patent\_number--identify a patent associated with a particular drug in a particular _Orange Book_edition. The variable use\_code is also needed to identify an observation, as sometimes a patent may have more than one code. Similarly, ped\_extension is needed to uniquely identify an observation as a patent may be listed both with and without a pediatric extension. 
 
