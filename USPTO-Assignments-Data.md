@@ -27,3 +27,32 @@ There are six components of this directory:
     * pat_assign_dataset_schema.pdf
                         - data schema that shows how the six .dta files relate on the variable rf_id. Good
                         reference for which variables are in each data set.
+
+## Data Files
+
+Dta.zip - When inflated, produces six .dta files:
+* assignee.dta  - assignee data built by USPTO from XML files.
+* assignment.dta - assignment data built by USPTO from XML files: mostly administrative variables
+* assignment_conveyance.dta - data set constructed by the USPTO from assignment.dta: standardizes conveyance text
+                                and provides an indicator for employer assignments.
+* assignor.dta - assignor data built by USPTO from XML files.
+* documentid.dta - property (application and patent) data built by USPTO from XML files.
+* documentid_admin.dta - data set constructed by the USPTO from documentid.dta and internal USPTO data. It
+                                provides corrections to some missing and mistaken application and patent numbers
+                                in documentid.dta.
+
+## Data Construction
+This /raw/ directory processes six .dta files from the USPTO. For all six, all
+string variables were trimmed and made uppercase, and duplicates were dropped.
+For assignment.dta and assignment_conveyance.dta, nonsensical rf_ids (assignment
+transaction identifers) were dropped. These nonsensical rf_ids do not appear in the
+other four .dta files and hence couldn't have been integrated by merging anyways.
+For documentid.dta, I made rf_id, appno_doc_num (application number), and grant_doc_num
+(patent number) key variables by dropping observations with missing publication numbers
+when there existed an identical rf_id-appno_doc_num-grant_doc_num with a non-missing
+publication number.
+
+## Related Publications
+
+
+
