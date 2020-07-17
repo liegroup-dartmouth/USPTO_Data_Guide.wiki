@@ -1,5 +1,3 @@
-# USPTO Assignments Data
-
 ## Overview
 
 The USPTO allows parties to record assignments of patents and patent applications to, as much as possible, maintain a complete history of claimed interests in a patent. The USPTO also permits recording of other documents that affect title (such as certificates of name change and mergers of businesses) or are relevant to patent ownership (such as licensing agreements, security interests, mortgages, and liens). This /raw/ directory processes patent assignments .dta files downloaded from
@@ -14,7 +12,7 @@ There are six components of this directory:
                 - log of process_assignments.do
 * README.txt
                 - a file giving much of the same information as this page about the directory
-* /data/ - a folder containing dta.zip, a zip file that contains the six original data files built by USPTO (add in what year when figure out). The data is covered in more detail in the Data Files section of this guide.
+* /data/ - a folder containing dta.zip, a zip file that contains the six original data files built by USPTO (add in what year when figure out). The data is covered in more detail in the [Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments/data-files) section of this guide.
 
 * /dta/ - contains the six processed versions of the original data files from /data/
 * /docs/ -
