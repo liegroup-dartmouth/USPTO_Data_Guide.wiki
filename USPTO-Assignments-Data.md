@@ -1,6 +1,6 @@
 ## Overview
 
-The USPTO allows parties to record assignments of patents and patent applications to, as much as possible, maintain a complete history of claimed interests in a patent. The USPTO also permits recording of other documents that affect title (such as certificates of name change and mergers of businesses) or are relevant to patent ownership (such as licensing agreements, security interests, mortgages, and liens). The .dta files are downloaded from https://bulkdata.uspto.gov/data2/patent/assignment/economics/[last_year]/ automatically on a yearly interval. The 2019 update to the Patent Assignment Dataset contains detailed information on 8.6 million patent assignments and other transactions recorded at the USPTO since 1970 and involving roughly 14.9 million patents and patent applications. It is derived from the recording of patent transfers by parties with the USPTO.
+The USPTO allows parties to record assignments of patents and patent applications to, as much as possible, maintain a complete history of claimed interests in a patent. The USPTO also permits recording of other documents that affect title (such as certificates of name change and mergers of businesses) or are relevant to patent ownership (such as licensing agreements, security interests, mortgages, and liens). These .dta files are downloaded from https://bulkdata.uspto.gov/data2/patent/assignment/economics/[last_year]/ automatically on a yearly interval. The 2019 update to the Patent Assignment Dataset contains detailed information on 8.6 million patent assignments and other transactions recorded at the USPTO since 1970 and involving roughly 14.9 million patents and patent applications. It is derived from the recording of patent transfers by parties with the USPTO.
 
 ## Directory Structure
 
@@ -19,10 +19,9 @@ There are six components of this directory:
     * USPTO_Patents_Assignment_Dataset_WP.pdf
                         - a working paper from USPTO that describes the creation of the files in /data/
                         and provides some summary statistics about the data sets. NOTE: The summary
-                        statistics in this working paper are current for the data through 2014--we are
-                        using data through 2015.
+                        statistics in this working paper are current for the data through 2014.
     * pat_assign_dataset_schema.pdf
-                        - data schema that shows how the six .dta files relate on the variable rf_id. Good
+                        - data schema that shows how the six .dta files relate on the variable rf_id. This is a good
                         reference for which variables are in each data set.
 
 ## Data Files
@@ -49,7 +48,6 @@ For documentid.dta, I made rf_id, appno_doc_num (application number), and grant_
 when there existed an identical rf_id-appno_doc_num-grant_doc_num with a non-missing
 publication number.
 
-## Related Publications
 
 
 
