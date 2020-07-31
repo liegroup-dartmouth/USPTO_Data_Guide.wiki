@@ -17,6 +17,8 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 ## Related Papers
 
+* [Akcigit, Ufuk, Murat Alp Celik, and Jeremy Greenwood. "Buy, Keep, or Sell: Economic Growth and the Market for Ideas." Econometrica 84.3 (2016): 943-84.](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA12144)
+
 * [Figueroa, Nicolás, and Carlos J Serrano. "Patent Trading Flows of Small and Large Firms." Research Policy 48.7 (2019): 1601-616.](https://www.sciencedirect.com/science/article/abs/pii/S0048733319300630)
 
 * [Fischer, Timo, and Joachim Henkel. "Patent Trolls on Markets for Technology - An Empirical Analysis of NPEs' Patent Acquisitions." Research Policy 41.9 (2012): 1519-1533.](https://www.sciencedirect.com/science/article/abs/pii/S0048733312001394)
@@ -30,8 +32,6 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 * [Serrano, Carlos J. "The Dynamics of the Transfer and Renewal of Patents." RAND Journal of Economics 41.4 (2010): 686-708.](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1756-2171.2010.00117.x)
 
 * [Serrano, Carlos J. "Estimating the Gains from Trade in the Market for Patent Rights." International Economic Review 59.4 (2018): 1877-904.](https://onlinelibrary.wiley.com/doi/abs/10.1111/iere.12338)
-
-* [Akcigit, Ufuk, Murat Alp Celik, and Jeremy Greenwood. "Buy, Keep, or Sell: Economic Growth and the Market for Ideas." Econometrica 84.3 (2016): 943-84.](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA12144)
 
 
 
