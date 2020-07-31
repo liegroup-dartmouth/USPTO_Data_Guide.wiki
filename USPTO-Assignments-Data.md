@@ -5,7 +5,6 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 ## Data Files
 
-Dta.zip - When inflated, produces six .dta files:
 * assignee.dta  - assignee data built by USPTO from XML files.
 * assignment.dta - assignment data built by USPTO from XML files: mostly administrative variables
 * assignment_conveyance.dta - data set constructed by the USPTO from assignment.dta: standardizes conveyance text
