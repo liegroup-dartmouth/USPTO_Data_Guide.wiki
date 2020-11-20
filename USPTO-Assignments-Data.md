@@ -31,7 +31,7 @@ This data set was constructed by the USPTO from documentid.dta and internal USPT
 
 ## Clean Data Files
 
-The directory `/dta/` contains all the clean .dta files listed above in [Clean Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files). These are the processed versions of the files by the same names in `/data/`.
+The directory `/dta/` contains all the clean .dta files listed above in [Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files). These are the processed versions of the files by the same names in `/data/`.
 
 ## Documentation
 
