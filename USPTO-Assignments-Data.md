@@ -39,7 +39,7 @@ The directory `/docs/` contains two PDFs. The first is pat_assign_dataset_schema
 
 ## Unprocessed Data Files
 
-The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). When unzipped, dta.zip yields six .dta files by the same names as those in `/dta/` (listed and described [above](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files)). These .dta files are also in the `/data/` directory. These are the unprocessed versions of the files in `/dta/`.
+The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). When unzipped, dta.zip yields six .dta files by the same names as those in `/dta/`. The .dta files in the `/data/` directory are the unprocessed versions of the files in `/dta/`.
 
 ## process_assignments.do
 
