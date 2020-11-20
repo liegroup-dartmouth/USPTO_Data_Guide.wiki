@@ -1,6 +1,6 @@
 # Overview
 
-The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) keeps an assignments dataset, which allows parties to record the assignments of patents and patent applications to maintain a history of claimed interests in a patent. The USPTO also permits recording of other documents that affect title (such as certificates of name change and mergers of businesses) or are relevant to patent ownership (such as licensing agreements, security interests, mortgages, and liens) ([USPTO Assignments Data website](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset)). While such recordings are optional, it is thought that the transfer of patent ownership is most often recorded because assignments are not legally binding unless filed with the USPTO ([Serrano 2010](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2010.00117.x)).  The data files can be downloaded from https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset. The 2019 update to the Patent Assignment Dataset contains detailed information on 8.6 million patent assignments and other transactions recorded at the USPTO since 1970 and involving roughly 14.9 million patents and patent applications. It is derived from the recording of patent transfers by parties with the USPTO ([USPTO Assignments Data website](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset)).
+The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) keeps an assignments dataset, which allows parties to record the assignments of patents and patent applications to maintain a history of claimed interests in a patent. The USPTO also permits recording of other documents that affect title (such as certificates of name change and mergers of businesses) or are relevant to patent ownership (such as licensing agreements, security interests, mortgages, and liens) ([USPTO Assignments Data website](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset)). While such recordings are optional, it is thought that the transfer of patent ownership is most often recorded because assignments are not legally binding unless filed with the USPTO ([Serrano, 2010](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2010.00117.x)).  The data files can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). The 2019 update to the Patent Assignment Dataset contains detailed information on 8.6 million patent assignments and other transactions recorded at the USPTO since 1970 and involving roughly 14.9 million patents and patent applications. It is derived from the recording of patent transfers by parties with the USPTO ([USPTO Assignments Data website](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset)).
 
 
 # Data Files
@@ -39,7 +39,7 @@ The directory `/docs/` contains two PDFs. The first is pat_assign_dataset_schema
 
 ## Unprocessed Data Files
 
-The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO](https://bulkdata.uspto.gov/data2/patent/assignment/economics/2015/). When unzipped, dta.zip yields six .dta files by the same names as those in `/dta/` (listed and described [above](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files)). These .dta files are also in the `/data/` directory. These are the unprocessed versions of the files in `/dta/`.
+The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). When unzipped, dta.zip yields six .dta files by the same names as those in `/dta/` (listed and described [above](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files)). These .dta files are also in the `/data/` directory. These are the unprocessed versions of the files in `/dta/`.
 
 ## process_assignments.do
 
@@ -49,7 +49,14 @@ This .do file processes the .dta files in `/data/` to produce those in `/dta/`. 
 
 ## Original Source
 
-This data is originally from the USPTO and is available for download [here](https://bulkdata.uspto.gov/data2/patent/assignment/economics/2015/).
+This data is originally from the USPTO and the zipped data is available for download [here](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset).
+
+## Summary of Stata Code
+
+In order to create the processed files in `/dta/`, we perform the following steps (each data set is modified one at a time, so the steps are not performed in this order):
+1. **Standardize the `rf_id` variable**&mdash;We drop observations with `rf_id` variables with fewer than 8 characters in assignment.dta and in assignment_conveyance.dta.
+2. **Process documentid.dta**&mdash;We make `rf_id`, `grant_doc_num`, and `appno_doc_num` the key variables. We drop observations missing publication numbers (`pgpub_doc_num`) if a non-missing value is available for another observation with the same combination of the key variables.
+3. **Check merges and drop duplicates**&mdash;We confirm that all of the finished .dta files can both be perfectly merged with assignment.dta using `rf_id`. We also drop duplicate observations in each data set.
 
 # Related Publications
 
