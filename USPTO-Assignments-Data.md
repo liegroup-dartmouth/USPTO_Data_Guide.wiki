@@ -49,7 +49,7 @@ This .do file processes the .dta files in `/data/` to produce those in `/dta/`. 
 
 ## Original Source
 
-This data is originally from the USPTO and the zipped data is available for download [here](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset).
+This data is originally from the USPTO and the zipped data is available for download [here](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). The webpage includes download links as well as instructions for how to cite this data set.
 
 ## Summary of Stata Code
 
