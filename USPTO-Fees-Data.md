@@ -46,6 +46,29 @@ The subdirectory `/data/` contains three files:
 * `MaintFeeEventDesc_yyyymmdd.txt`&mdash;A text file with all event codes and their definitions. Date shows the last update from the USPTO.
 * `MaintFeeEvents_yyyymmdd.txt`&mdash;Text file data set with one observation for each event. Contains all the information in [clean data file](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files) `maintenance_full.dta`. Date shows the last update from the USPTO.
 
+## import.do
+
+This file is a Stata script that takes in the [unprocessed files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Unprocessed-Data-Files) and outputs [processed versions](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files) that are ready for analysis.  The steps are described [below](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Summary-of-Stata-Code).
+
 # Data Construction
 
+## Original Source
+
+The [unprocessed data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Unprocessed-Data-Files) are updated weekly and can be downloaded from the [USPTO](https://bulkdata.uspto.gov/data/patent/maintenancefee/). We automatically download these files annually and re-process them to build the [cleaned data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files).
+
+## Summary of Stata Code
+
+In order to create the [data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files) in `/dta/`, we perform the following steps:
+
+1. We import the data from `/data/MaintFeeEvents_yyyymmdd.txt` in fixed format.
+2. We immediately save it in DTA format as `/dta/maintenance_full.dta`.
+3. We drop all events that are **not** expirations (expirations are marked by an `eventcode` value of "EXP"). 
+4. We take the dates of these expiry events as our `expdate` variable and save only the patent numbers and expiry dates in `/dta/expiry_maintenance.dta`.
+
+The code to perform these steps is in `import.do`.
+
 # Related Publications
+
+* [Ariel Pakes. “Patents as Options: Some Estimates of the Value of Holding European Patent Stocks.” Econometrica 54, no. 4 (July 1986): 755–84.](https://www.jstor.org/stable/1912835)
+* [Schankerman, Mark, and Ariel Pakes. “Estimates of the Value of Patent Rights in European Countries During the Post-1950 Period.” The Economic Journal96 384 (December 1986): 1052–76.](https://www.jstor.org/stable/2233173)
+* [Serrano, Carlos J. “The Dynamics of the Transfer and Renewal of Patents.” The RAND Journal of Economics 41, no. 4 (2010): 686–708.](https://doi.org/10.1111/j.1756-2171.2010.00117.x)
