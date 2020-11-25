@@ -25,3 +25,7 @@ There are two documentation files in the `/docs/` subdirectory:
 * **US_PGPub_CPC_MCF.docx**&mdash;Describes the data on pre-grant publications (aka applications).
 
 Each documentation file describes the structure of the relevant ZIP file and its contents, includes an example record, and lists variables with their definitions and XML tags.
+
+# Related Publications
+
+[European Patent Organization, and US Patent and Trademark Office. “Guide to the CPC.” EPO and USPTO, February 1, 2017.](https://www.cooperativepatentclassification.org/wcm/connect/cpc/212f75e9-e9d4-4446-ad7f-b8e943588d1b/Guide+to+the+CPC.pdf?MOD=AJPERES&CVID=)
