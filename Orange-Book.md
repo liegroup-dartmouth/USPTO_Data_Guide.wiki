@@ -1,5 +1,5 @@
 # Overview
-Formally known as _Approved Drug Products With Therapeutic Equivalence Evaluations_, the USPTO Orange Book lists products approved on the basis of safety and effectiveness by the Food and Drug Administration (FDA). The files below contain patent and exclusivity tables for years 1985&ndash;2016 (no Orange Book was published in 1986). PDF versions of the Orange Books were obtained via a Freedom of Information Act (FOIA) request, and data from these PDF files was either hand-entered or parsed to create digital files. 
+The USPTO Orange Book, also known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, lists products approved on the basis of safety and effectiveness by the US Food and Drug Administration (FDA). The files below contain patent and exclusivity tables for years 1985&ndash;2016 (no Orange Book was published in 1986). PDF versions of the Orange Books were obtained via a Freedom of Information Act (FOIA) request, and data from these PDF files was either hand-entered or parsed to create digital files. 
 
 The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/people/heidi-williams). Digitization of this data was supported by NIH P01AG005842, Project 8 and NIH R24 AG048059. It is requested that work using this data acknowledges this support.
 
