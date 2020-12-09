@@ -3,7 +3,7 @@
 The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) keeps an assignments dataset, which allows parties to record the assignments of patents and patent applications to maintain a history of claimed interests in a patent. The USPTO also permits recording of other documents that affect title (such as certificates of name change and mergers of businesses) or are relevant to patent ownership (such as licensing agreements, security interests, mortgages, and liens) ([USPTO Assignments Data website](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset)). While such recordings are optional, it is thought that the transfer of patent ownership is most often recorded because assignments are not legally binding unless filed with the USPTO ([Serrano, 2010](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1756-2171.2010.00117.x)).  The data files can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). The 2019 update to the Patent Assignment Dataset contains detailed information on 8.6 million patent assignments and other transactions recorded at the USPTO since 1970 and involving roughly 14.9 million patents and patent applications. It is derived from the recording of patent transfers by parties with the USPTO ([USPTO Assignments Data website](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset)).
 
 
-# Related Publications
+# Related publications
 
 * [Akcigit, Ufuk, Murat Alp Celik, and Jeremy Greenwood. "Buy, Keep, or Sell: Economic Growth and the Market for Ideas." Econometrica 84.3 (2016): 943-84.](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA12144)
 
@@ -23,7 +23,7 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 * [Serrano, Carlos J. "Estimating the Gains from Trade in the Market for Patent Rights." International Economic Review 59.4 (2018): 1877-904.](https://onlinelibrary.wiley.com/doi/abs/10.1111/iere.12338)
 
-# Data Files
+# Data files
 
 This data set contains six files intended to be used in analysis. All six of these are in the [Clean Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Clean-Data-Files) section of the directory. The data schema file in the [Docmentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation) directory shows how these six .dta files relate using the variable `rf_id` and lists the variables in each one. More detailed information on this data and its construction can be found in [Marco et al. (2015)]( https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf), which is also in the [Documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation) section of the directory.
 
@@ -47,9 +47,9 @@ This data set contains property (application and patent) data built by the USPTO
 ## documentid_admin.dta
 This data set was constructed by the USPTO from documentid.dta and internal USPTO data. It provides corrections to some missing and mistaken application and patent numbers in documentid.dta. It contains document numbers for applications and granted patents and a flag to identify errors.
 
-# Directory Structure
+# Directory structure
 
-## Clean Data Files
+## Clean data files
 
 The directory `/dta/` contains all the clean .dta files listed above in [Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files). These are the processed versions of the files by the same names in `/data/`.
 
@@ -57,7 +57,7 @@ The directory `/dta/` contains all the clean .dta files listed above in [Data Fi
 
 The directory `/docs/` contains two PDFs. The first is pat_assign_dataset_schema.pdf, which contains the schema diagram for the assignment data sets. The second is USPTO_Patents_Assignment_Datset_WP.pdf, which is a working paper from the USPTO detailing the contents and construction of the Assignments data. It can also be found as [Marco et al. (2015)]( https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf).
 
-## Unprocessed Data Files
+## Unprocessed data files
 
 The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). When unzipped, dta.zip yields six .dta files by the same names as those in `/dta/`. The .dta files in the `/data/` directory are the unprocessed versions of the files in `/dta/`.
 
@@ -65,13 +65,13 @@ The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO
 
 This .do file processes the .dta files in `/data/` to produce those in `/dta/`. The script is described in more detail in the [Data Construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Construction) section below.
 
-# Data Construction
+# Data construction
 
-## Original Source
+## Original source
 
 This data is originally from the USPTO and the zipped data is available for download [here](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). The webpage includes download links as well as instructions for how to cite this data set.
 
-## Summary of Stata Code
+## Summary of Stata code
 
 In order to create the processed files in `/dta/`, we perform the following steps (each data set is modified one at a time, so the steps are not performed in this order):
 1. **Standardize the `rf_id` variable**&mdash;We drop observations with `rf_id` variables with fewer than 8 characters in assignment.dta and in assignment_conveyance.dta.
