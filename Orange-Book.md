@@ -8,7 +8,7 @@ The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/
 
 # Data files
 
-This data set contains four data files intended for external use. All four files are located in the [Clean Data Files](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#clean-data-files) section of the directory. As an example, we have reproduced a table from the Orange Book in Table 1 which we will reference throughout this section.
+This data set contains four data files intended for external use. All four files are located in the [clean data files](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#clean-data-files) section of the directory. As an example, we have reproduced a table from the Orange Book in Table 1 which we will reference throughout this section.
 
 ### Table 1
 
@@ -56,7 +56,7 @@ This file includes three variables: edition, exclusivity\_code, and exclusivity\
 
 Contains the final .dta files, as well as all code and intermediate files necessary for their creation. Contains several subfolders:
 * /scripts/ contains create_final_data.do, the master .do file used to create the clean data sets, as well as its log file, create_final_data.log. Script was written for Stata 15 running on a Linux operating system.
-* /corrected_discrepancies_excel/ contains hand-entered corrections made during data construction. Detailed descriptions of each file are available below in [Hand Corrections](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#hand-corrections).
+* /corrected_discrepancies_excel/ contains hand-entered corrections made during data construction. Detailed descriptions of each file are available below in [hand corrections](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#hand-corrections).
 * /temp/, /txt/, and /exported_discrepancies_excel/ are auxiliary folders created during the program's run. They can be deleted after the process terminates, but are left here for the sake of completeness.
 
 Available both as [individual files](https://data.nber.org/fda/orange-book/historical/1986-2016/4_clean_tables_stata/) and [a single zip archive](https://data.nber.org/fda/orange-book/historical/1986-2016/4_clean_tables_stata.zip)
