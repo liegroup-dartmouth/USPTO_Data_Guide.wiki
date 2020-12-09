@@ -5,23 +5,23 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 # Related publications
 
-* [Akcigit, Ufuk, Murat Alp Celik, and Jeremy Greenwood. "Buy, Keep, or Sell: Economic Growth and the Market for Ideas." Econometrica 84.3 (2016): 943-84.](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA12144)
+* [Buy, Keep, or Sell: Economic Growth and the Market for Ideas](https://onlinelibrary.wiley.com/doi/abs/10.3982/ECTA12144)
 
-* [Figueroa, Nicolás, and Carlos J Serrano. "Patent Trading Flows of Small and Large Firms." Research Policy 48.7 (2019): 1601-616.](https://www.sciencedirect.com/science/article/abs/pii/S0048733319300630)
+* [Patent Trading Flows of Small and Large Firms](https://www.sciencedirect.com/science/article/abs/pii/S0048733319300630)
 
-* [Fischer, Timo, and Joachim Henkel. "Patent Trolls on Markets for Technology - An Empirical Analysis of NPEs' Patent Acquisitions." Research Policy 41.9 (2012): 1519-1533.](https://www.sciencedirect.com/science/article/abs/pii/S0048733312001394)
+* [Patent Trolls on Markets for Technology - An Empirical Analysis of NPEs' Patent Acquisitions](https://www.sciencedirect.com/science/article/abs/pii/S0048733312001394)
 
-* [Galasso, Alberto, Mark Schankerman, and Carlos J. Serrano. "Trading and Enforcing Patent Rights." RAND Journal of Economics 44.2 (2013): 275-312.](https://onlinelibrary.wiley.com/doi/full/10.1111/1756-2171.12020)
+* [Trading and Enforcing Patent Rights](https://onlinelibrary.wiley.com/doi/full/10.1111/1756-2171.12020)
 
-* [Hochberg, Yael V, Carlos J Serrano, and Rosemarie H Ziedonis. "Patent Collateral, Investor Commitment, and the Market for Venture Lending." Journal of Financial Economics 130.1 (2018): 74-94.](https://www.sciencedirect.com/science/article/abs/pii/S0304405X1830151X)
+* [Patent Collateral, Investor Commitment, and the Market for Venture Lending](https://www.sciencedirect.com/science/article/abs/pii/S0304405X1830151X)
 
-* [Mann, William. "Creditor Rights and Innovation: Evidence from Patent Collateral." Journal of Financial Economics 130.1 (2018): 25-47.](https://www.sciencedirect.com/science/article/abs/pii/S0304405X18301776)
+* [Creditor Rights and Innovation: Evidence from Patent Collateral](https://www.sciencedirect.com/science/article/abs/pii/S0304405X18301776)
 
-* [Marco, Alan C, Amanda F Myers, Stuart Graham, Paul D’Agostino, and Kirsten Apple. “The USPTO Patent Assignment Dataset: Descriptions and Analysis.” Working Paper, July 2015, 53.](https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf)
+* [The USPTO Patent Assignment Dataset: Descriptions and Analysis](https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf)
 
-* [Serrano, Carlos J. "The Dynamics of the Transfer and Renewal of Patents." RAND Journal of Economics 41.4 (2010): 686-708.](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1756-2171.2010.00117.x)
+* [The Dynamics of the Transfer and Renewal of Patents](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1756-2171.2010.00117.x)
 
-* [Serrano, Carlos J. "Estimating the Gains from Trade in the Market for Patent Rights." International Economic Review 59.4 (2018): 1877-904.](https://onlinelibrary.wiley.com/doi/abs/10.1111/iere.12338)
+* [Estimating the Gains from Trade in the Market for Patent Rights](https://onlinelibrary.wiley.com/doi/abs/10.1111/iere.12338)
 
 # Data files
 
