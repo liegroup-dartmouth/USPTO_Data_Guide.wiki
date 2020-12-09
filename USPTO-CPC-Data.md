@@ -4,7 +4,7 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 # Related publications
 
-[European Patent Organization, and US Patent and Trademark Office. “Guide to the CPC.” EPO and USPTO, February 1, 2017.](https://www.cooperativepatentclassification.org/wcm/connect/cpc/212f75e9-e9d4-4446-ad7f-b8e943588d1b/Guide+to+the+CPC.pdf?MOD=AJPERES&CVID=)
+* [Guide to the CPC](https://www.cooperativepatentclassification.org/wcm/connect/cpc/212f75e9-e9d4-4446-ad7f-b8e943588d1b/Guide+to+the+CPC.pdf?MOD=AJPERES&CVID=)
 
 # Data files
 
