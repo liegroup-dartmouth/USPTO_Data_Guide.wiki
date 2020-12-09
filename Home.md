@@ -5,3 +5,5 @@
 * [USPTO Assignments Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data)&mdash;These files contain records of assignments of patents and patent applications to maintain a history of claimed interests in a patent.
 
 * [USPTO CPC Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-CPC-Data)&mdash;These files contain data from the USPTO on the Cooperative Patent Classification (CPC) codes for USPTO Utility patents and applications.
+
+* [USPTO Fees Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data) These files contain data from the USPTO on patent maintenance events, including fee payments and expirations.
