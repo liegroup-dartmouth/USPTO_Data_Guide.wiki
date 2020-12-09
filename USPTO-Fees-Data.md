@@ -10,11 +10,11 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 # Data files
 
-This data set has two files intended for analysis, listed below. Both of these are in the [clean data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Clean-Data-Files) section of this page. For more detailed descriptions of variables, check the documentation file available for download [here](https://bulkdata.uspto.gov/data/patent/maintenancefee/). The documentation file is also in the [Documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Documentation) section of this directory. The processed files are created by the Stata script import.do, described [here](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Construction).
+This data set is downloaded as one ZIP file containing two TXT files. For more detailed descriptions of variables, check the documentation file available for download [here](https://bulkdata.uspto.gov/data/patent/maintenancefee/). The documentation file is described also in the [documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Documentation) section of this page. One potential list of steps for processing the downloaded data is described described [here](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-construction).
 
-## maintenance_full.dta
+## MaintFeeEvents_yyyymmdd.txt
 
-This file contains all of the variables from the [Unprocessed Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Unprocessed-Data-Files).
+This file contains data on the following variables:
 
 | Variable Name  | Type  |  Definition | 
 |---|---|---|
@@ -24,53 +24,45 @@ This file contains all of the variables from the [Unprocessed Data Files](https:
 | appdate  | numeric  | Application date, yyyymmdd |
 | issue date  | numeric  | Issue date, yyyymmdd |
 | eventdate| numeric  | Maintenance fee event entry date, yyyymmdd |
-| eventcode| string  |Up to 5-character alphanumeric code, may have trailing spaces. Contains codes describing each event. Definitions in [documentation file](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Documentation) and in `MaintFeeEventsDesc_yyyymmdd.txt` in the [Unprocessed Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Unprocessed-Data-Files).|
+| eventcode| string  |Up to 5-character alphanumeric code, may have trailing spaces. Contains codes describing each event. Definitions in [documentation file](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Documentation) and in `MaintFeeEventsDesc_yyyymmdd.txt`.|
 
-## expiry_maintenance.dta
-
-This file contains patent numbers and their expiration dates.
+## MaintFeeEventsDesc_yyyymmdd.txt
+This file contains the definitions of the event codes used in `MaintFeeEvents_yyyymmdd.txt'.
 
 | Variable Name  | Type  |  Definition | 
 |---|---|---|
-| patnum  | string  |  U.S. patent number. For Utility patents, this is 13 digits right justified with leading zeros. For Reissued patents, this is "RE" followed by 5 digits, also right justified with leading zeros. |
-| expdate  | numeric  |  Expiration date, yyyymmdd|
+| eventcode| string  |Up to 5-character alphanumeric code, may have trailing spaces. Contains codes describing each event.|
+| description| string  |Alphanumeric field that contains the description associated with the event code.|
+
 
 # Directory structure
 
-## Clean data files
-
-The subdirectory `/dta/` contains the files described in the [Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files).
-
 ## Documentation
 
-The subdirectory `/docs/` contains the file `MaintFeeEventsFileDocumentation.doc` which is also available for download [here](https://bulkdata.uspto.gov/data/patent/maintenancefee/).
+The file `MaintFeeEventsFileDocumentation.doc` is available for download [here](https://bulkdata.uspto.gov/data/patent/maintenancefee/). It describes the TXT files and includes additional information on variables and code definitions.
 
-## Unprocessed data files
+## Data files
 
-The subdirectory `/data/` contains three files:
+The data is packaged as a ZIP file:
 * `MaintFeeEvents.zip`&mdash;The zipped data downloaded from the [USPTO](https://bulkdata.uspto.gov/data/patent/maintenancefee/).
+
+When unzipped, this ZIP file produces:
 * `MaintFeeEventDesc_yyyymmdd.txt`&mdash;A text file with all event codes and their definitions. Date shows the last update from the USPTO.
-* `MaintFeeEvents_yyyymmdd.txt`&mdash;Text file data set with one observation for each event. Contains all the information in [clean data file](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files) `maintenance_full.dta`. Date shows the last update from the USPTO.
-
-## import.do
-
-This file is a Stata script that takes in the [unprocessed files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Unprocessed-data-files) and outputs [processed versions](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-files) that are ready for analysis.  The steps are described [below](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Summary-of-Stata-Code).
+* `MaintFeeEvents_yyyymmdd.txt`&mdash;Text file data set with one observation for each event. Date shows the last update from the USPTO.
 
 # Data construction
 
 ## Original source
 
-The [unprocessed data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Unprocessed-Data-Files) are updated weekly and can be downloaded from the [USPTO](https://bulkdata.uspto.gov/data/patent/maintenancefee/). We automatically download these files annually and re-process them to build the [cleaned data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files).
+The [data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-files) are updated weekly and can be downloaded from the [USPTO](https://bulkdata.uspto.gov/data/patent/maintenancefee/).
 
 ## Summary of Stata code
 
-In order to create the [data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data#Data-Files) in `/dta/`, we perform the following steps:
+One possible set of steps to process the TXT files to prepare them to be used in analysis is as follows:
 
 1. We import the data from `/data/MaintFeeEvents_yyyymmdd.txt` in fixed format.
-2. We immediately save it in DTA format as `/dta/maintenance_full.dta`.
+2. We immediately save it in DTA format to have an easily accessible copy of the full data set.
 3. We drop all events that are **not** expirations (expirations are marked by an `eventcode` value of "EXP"). 
-4. We take the dates of these expiry events as our `expdate` variable and save only the patent numbers and expiry dates in `/dta/expiry_maintenance.dta`.
-
-The code to perform these steps is in `import.do`.
+4. We take the dates of these expiry events as our `expdate` variable and save only the patent numbers and expiry dates as a simpler DTA format file that focuses on expirations.
 
 
