@@ -4,9 +4,9 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 # Related publications
 
-* [Ariel Pakes. “Patents as Options: Some Estimates of the Value of Holding European Patent Stocks.” Econometrica 54, no. 4 (July 1986): 755–84.](https://www.jstor.org/stable/1912835)
-* [Schankerman, Mark, and Ariel Pakes. “Estimates of the Value of Patent Rights in European Countries During the Post-1950 Period.” The Economic Journal96 384 (December 1986): 1052–76.](https://www.jstor.org/stable/2233173)
-* [Serrano, Carlos J. “The Dynamics of the Transfer and Renewal of Patents.” The RAND Journal of Economics 41, no. 4 (2010): 686–708.](https://doi.org/10.1111/j.1756-2171.2010.00117.x)
+* [Patents as Options: Some Estimates of the Value of Holding European Patent Stocks](https://www.jstor.org/stable/1912835)
+* [Estimates of the Value of Patent Rights in European Countries During the Post-1950 Period](https://www.jstor.org/stable/2233173)
+* [The Dynamics of the Transfer and Renewal of Patents](https://doi.org/10.1111/j.1756-2171.2010.00117.x)
 
 # Data files
 
