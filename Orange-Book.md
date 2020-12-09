@@ -4,7 +4,7 @@ The USPTO Orange Book, also known as _Approved Drug Products with Therapeutic Eq
 The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/people/heidi-williams). Digitization of this data was supported by NIH P01AG005842, Project 8 and NIH R24 AG048059. It is requested that work using this data acknowledges this support.
 
 # Related publications
-[Hemphill, C. Scott](https://its.law.nyu.edu/facultyprofiles/index.cfm?fuseaction=profile.overview&personid=40904), and [Bhaven N. Sampat](https://www.mailman.columbia.edu/people/our-faculty/bns3). "Evergreening, patent challenges, and effective market life in pharmaceuticals." _Journal of Health Economics_ 31.2 (2012): 327&ndash;339.<sup>[ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0167629612000057)</sup>
+* [Evergreening, patent challenges, and effective market life in pharmaceuticals](https://www.sciencedirect.com/science/article/pii/S0167629612000057)
 
 # Data files
 
