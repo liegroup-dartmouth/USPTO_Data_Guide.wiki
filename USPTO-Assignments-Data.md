@@ -25,7 +25,7 @@ The [United States Patent and Trademark Office](https://www.uspto.gov/) (USPTO) 
 
 # Data files
 
-This data set contains six files intended to be used in analysis. All six of these are in the [Clean Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Clean-Data-Files) section of the directory. The data schema file in the [Docmentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation) directory shows how these six .dta files relate using the variable `rf_id` and lists the variables in each one. More detailed information on this data and its construction can be found in [Marco et al. (2015)]( https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf), which is also in the [Documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation) section of the directory.
+This data set contains six files intended to be used in analysis.The data schema file in the [Docmentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation) shows how these six .dta files relate using the variable `rf_id` and lists the variables in each one. More detailed information on this data and its construction can be found in [Marco et al. (2015)]( https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf), which is also in the [Documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation).
 
 ## assignee.dta  
 
@@ -33,7 +33,7 @@ This file contains assignee data built by USPTO from XML files. It includes vari
 
 ## assignment.dta
 
-This file contains assignment data built by USPTO from XML files, which mostly consists of administrative variables. This includes correspondent addresses, the conveyance text (which describes the type of assignment), the recorded date of the assignment, and an indicator for whether the assignment was deleted. This file is at the root of the schema diagram in the [Documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation) section of the directory.
+This file contains assignment data built by USPTO from XML files, which mostly consists of administrative variables. This includes correspondent addresses, the conveyance text (which describes the type of assignment), the recorded date of the assignment, and an indicator for whether the assignment was deleted. This file is at the root of the schema diagram in the [Documentation](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Documentation).
 
 ## assignment_conveyance.dta
 This data set was constructed by the USPTO from assignment.dta to standardize conveyance text and provides an indicator for employer assignments. This is helpful in identifying which assignments are transfers across firm boundaries versus which are within firms, which can be useful as the latter are often actually administrative events [(Serrano, 2010)](https://onlinelibrary.wiley.com/doi/epdf/10.1111/j.1756-2171.2010.00117.x).
@@ -49,23 +49,17 @@ This data set was constructed by the USPTO from documentid.dta and internal USPT
 
 # Directory structure
 
-## Clean data files
-
-The directory `/dta/` contains all the clean .dta files listed above in [Data Files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Files). These are the processed versions of the files by the same names in `/data/`.
-
 ## Documentation
 
-The directory `/docs/` contains two PDFs. The first is pat_assign_dataset_schema.pdf, which contains the schema diagram for the assignment data sets. The second is USPTO_Patents_Assignment_Datset_WP.pdf, which is a working paper from the USPTO detailing the contents and construction of the Assignments data. It can also be found as [Marco et al. (2015)]( https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf).
+There are two documentation files. The first is [pat_assign_dataset_schema.pdf](https://www.uspto.gov/sites/default/files/documents/pat_assign_dataset_schema.pdf), which contains the schema diagram for the assignment data sets. The second is [USPTO_Patents_Assignment_Datset_WP.pdf](https://www.uspto.gov/sites/default/files/documents/USPTO_Patents_Assignment_Dataset_WP.pdf), which is a working paper from the USPTO detailing the contents and construction of the Assignments data. Both are available and linked on the download page for the data [here](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset).
 
-## Unprocessed data files
+## Data
 
-The directory `/data/` contains dta.zip, which can be downloaded from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). When unzipped, dta.zip yields six .dta files by the same names as those in `/dta/`. The .dta files in the `/data/` directory are the unprocessed versions of the files in `/dta/`.
-
-## process_assignments.do
-
-This .do file processes the .dta files in `/data/` to produce those in `/dta/`. The script is described in more detail in the [Data Construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-Construction) section below.
+The data is downloaded as dta.zip from the [USPTO](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-assignment-dataset). When unzipped, dta.zip yields six .dta files by the same names as those listed in the [data files](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data#Data-files) above.
 
 # Data construction
+
+The data as its downloaded is already well-suited for analysis. A few steps that help standardize variables are listed below.
 
 ## Original source
 
@@ -73,7 +67,7 @@ This data is originally from the USPTO and the zipped data is available for down
 
 ## Summary of Stata code
 
-In order to create the processed files in `/dta/`, we perform the following steps (each data set is modified one at a time, so the steps are not performed in this order):
+We perform the following steps to make minor changes to the downloaded data (each data set is modified one at a time, so the steps are not performed in this order):
 1. **Standardize the `rf_id` variable**&mdash;We drop observations with `rf_id` variables with fewer than 8 characters in assignment.dta and in assignment_conveyance.dta.
 2. **Process documentid.dta**&mdash;We make `rf_id`, `grant_doc_num`, and `appno_doc_num` the key variables. We drop observations missing publication numbers (`pgpub_doc_num`) if a non-missing value is available for another observation with the same combination of the key variables.
 3. **Check merges and drop duplicates**&mdash;We confirm that all of the finished .dta files can both be perfectly merged with assignment.dta using `rf_id`. We also drop duplicate observations in each data set.
