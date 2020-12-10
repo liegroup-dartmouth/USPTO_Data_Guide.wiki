@@ -5,6 +5,12 @@ The USPTO maintains the Patent Examination Research Dataset on patent applicatio
 
 * [What is the Probability of Receiving a U.S. Patent?](https://digitalcommons.law.yale.edu/cgi/viewcontent.cgi?referer=&httpsredir=1&article=1113&context=yjolt)
 
+* [Examining Patent Examination](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1485011)
+
+* [Is the Patent Office a Rubber Stamp?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=999098)
+
+* [Patent Statistics as Economic Indicators: A Survey](https://www.nber.org/books-and-chapters/rd-and-productivity-econometric-evidence/patent-statistics-economic-indicators-survey)
+
 # Data files
 
 The data files are updated annually. The last few years of data are posted by the USPTO [here](https://www.uspto.gov/learning-and-resources/electronic-data-products/patent-examination-research-dataset-public-pair) along with the relevant documentation files. The data is downloaded as ZIP files and is available in CSV and DTA format. For example, the 2019 version of the data (available [here](https://bulkdata.uspto.gov/data/patent/pair/economics/2019/)) lists the many different files that can be downloaded individually. You can also download all the DTA files at once as `dta.zip` or all of the CSV files at once as `csv.zip`. The individual data files each correspond to a tab on the [Public PAIR web portal](https://portal.uspto.gov/pair/PublicPair). The rest of this page discusses processing suggestions for `dta.zip` but the steps should translate easily to the CSV version or the individual data files.
