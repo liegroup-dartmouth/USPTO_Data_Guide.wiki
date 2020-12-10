@@ -6,4 +6,6 @@
 
 * [USPTO CPC Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-CPC-Data)&mdash;These files contain data from the USPTO on the Cooperative Patent Classification (CPC) codes for USPTO Utility patents and applications.
 
-* [USPTO Fees Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data) These files contain data from the USPTO on patent maintenance events, including fee payments and expirations.
+* [USPTO Fees Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Fees-Data)&mdash;These files contain data from the USPTO on patent maintenance events, including fee payments and expirations.
+
+* [USPTO PAIR Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-PAIR-Data)&mdash;These files contain data from the USPTO's Public Patent Application Information Retrieval (Public PAIR) system on the characteristics, history, and status of patent applications.
