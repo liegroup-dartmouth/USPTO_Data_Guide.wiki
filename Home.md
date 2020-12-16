@@ -10,4 +10,4 @@
 
 * [USPTO PAIR Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-PAIR-Data)&mdash;These files contain data from the USPTO's Public Patent Application Information Retrieval (Public PAIR) system on the characteristics, history, and status of patent applications.
 
-* [USPTO Technology Center Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Technology-Centers-Data)&mdash;This page describes how to construct a crosswalk between USPTO Technology Centers and Art Units.
+* [USPTO Technology Centers Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Technology-Centers-Data)&mdash;This page describes how to construct a crosswalk between USPTO Technology Centers and Art Units.
