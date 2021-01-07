@@ -2,6 +2,8 @@
 
 * [FDA Orange Book](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book)&mdash;The US Food and Drug Administration's (FDA) _Orange Book_, also known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, lists patent and exclusivity information for products approved on the basis of safety and effectiveness by the FDA.
 
+* [FDA Orphan Drugs](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data)&mdash;The US Food and Drug Administration (FDA) publishes records of drugs that receive an orphan drug designation and/or approval based on whether the drug addresses a rare condition.
+
 * [USPTO Assignments Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-Assignments-Data)&mdash;These files contain records of assignments of patents and patent applications to maintain a history of claimed interests in a patent.
 
 * [USPTO CPC Data](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/USPTO-CPC-Data)&mdash;These files contain data from the USPTO on the Cooperative Patent Classification (CPC) codes for USPTO Utility patents and applications.
