@@ -24,16 +24,50 @@ The data is downloaded in XLS format from the [FDA](https://www.fda.gov/industry
 
 ## Data files
 
+The data downloaded from the FDA as described in the [data construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#data-construction) section is a drug-level data set in an XLS format. It includes drugs that have been designated as orphan drugs and/or approved for orphan indication. The data file includes the following variables:
+
+| Variable name     | Description |
+| ----------- | ----------- |
+| generic name      | the generic name of the drug in question, may be a chemical formula      |
+| trade name   | the brand name of the drug if it has been approved         |
+| date designated   | date the drug received its orphan drug designation        |
+| orphan designation   | description of the condition that the orphan drug aims to treat|
+| orphan designation status   | orphan designation status of the drug, can be a combination of designated, approved, and/or withdrawn |
+| FDA orphan approval status | indicates whether the FDA has approved the drug for its orphan indication |
+| approved labeled indication   | if the drug has been approved, the labeled indication it was approved with |
+| marketing approval date   | the drug's marketing approval date, if it has been approved |
+| exclusivity end date   | if the drug is approved with exclusivity protection, the end date of the exclusivity |
+| exclusivity protected indication| the indication protected by exclusivity, if any|
+| sponsor company | the sponsor that initiated the OOPD evaluation for orphan status, as mentioned in the [overview](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#overview)|
+| sponsor address 1  | first line of sponsor address        |
+| sponsor address 2| second line of sponsor address        |
+| sponsor city| more sponsor address information        |
+| sponsor state| more sponsor address information        |
+| sponsor zip| more sponsor address information        |
+| sponsor country| more sponsor address information        |
+| CF grid key| for FDA purposes only       |
+
+As mentioned in the [data construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#data-construction) section, this original data file can be cleaned, filtered, and merged with other drugs data if needed.
+
 # Data construction
 
 ## Original source
 
-
 The data is available for download from the FDA [here](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/index.cfm#Search_param_field#Search_param_field) by selecting "All designations" from the dropdown menu next to "Search results" and "Download Excel file" from the dropdown menu next to "Output format". More detailed download instructions are available [here](https://www.fda.gov/industry/designating-orphan-product-drugs-and-biological-products/instructions-searchable-designation-database). The data is downloaded as an XLS file. These links are operational as of January 6, 2021.
-
-
 
 ## Summary of Stata code
 
+In order to prepare the downloaded Excel file for analysis, there are a few helpful changes:
+
+1. Convert the XLS file to a CSV (for easier importing in Stata).
+2. Trim excess characters off of string variables.
+3. Format variable names to your liking.
+
+The Orphan Drugs data may be more useful if combined with drugs@FDA data. Merging the data sets requires the following steps:
+
+1. From the drugs@FDA products data, keep one drug for each New Drug Application (NDA). If an NDA has a reference drug, keep that one as it will have the most accurate active ingredient information. If there is no reference drug, keep a random product. This should produce a data set with unique observations identified by application number.
+2. Get approval type and date data from drugs@FDA and merge it onto the NDA data set.
+3. From the cleaned FDA orphan drugs data prepared earlier, keep those that have an FDA approval status of "Approved for Orphan Indication". In order to merge with the drugs@FDA data, format active ingredient, drug name, action date, and designation date to be consistent between the two data sources.
+4. Merge the orphan drugs data with the prepared drugs@FDA data.
 
 
