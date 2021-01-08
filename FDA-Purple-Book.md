@@ -20,11 +20,42 @@ More information on biosimilar and interchangeable products can be found [here](
 
 The data can be downloaded in CSV or XLSX format from the FDA's [Purple Book search page](https://purplebooksearch.fda.gov/downloads). The files are dated by month of release and each one contains the full Purple Book database as well as a section that separates out the products added or changed in that release.
 
-# Directory structure
+The raw data includes the following variables:
+
+
+| Variable name     | Description |
+| ----------- | ----------- |
+| N/R/U | flags products that are new or updated in the release; "N" represents newly approved products, "R" represents products added in the current release, and "U" represents updated products  |
+| applicant | name of applicant |
+| BLA number | Biologics License Application (BLA) number|
+| proprietary name | brand name of the product |
+| proper name | generic name of the drug |
+| BLA type | approval type/pathway for Biologic License Application (BLA) |
+| status | approval status of the drug (e.g., Rx, OTC, Disc[^1]) |
+| licensure | licensing status |
+| approval date | date of approval |
+| ref. product proper name | generic name of reference drug |
+| ref. product proprietary name | brand name of reference drug |
+| supplement number | identifying number of supplement, if the BLA submission if a supplement |
+| submission type | submission type (e.g., original, supplement) |
+| license number | license number |
+| product number | product number |
+| center | name of center responsible for the BLA (CDER or CBER) |
+
+Although not listed above, the data also includes dates of licensure and exclusivity, dosage and administration information, and more.
+
+[^1]: "Disc" may indicate discontinued products.
+
+# Documentation
+
+* [FDA user guide for the Purple Book database](https://purplebooksearch.fda.gov/userguide)
 
 # Data construction
 
 ## Original source
 
+The Purple Book data is available for download [here](https://purplebooksearch.fda.gov/downloads) in XLSX or CSV format.
+
 ## Summary of cleaning and preparation
+
 
