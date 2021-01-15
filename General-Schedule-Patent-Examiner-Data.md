@@ -1,6 +1,6 @@
 # Overview
 
-This page describes a data set on patent examiners who work at the US Patent and Trademark Office (USPTO), including raw data on the General Schedule (GS) grades of patent examiners who worked at the USPTO from 2000-2013. The data also includes a roster that links examiners' names to the art units[^1] they worked for from 1993-2014. This data was collected by [Michael Frakes](https://scholar.google.com/citations?user=6oqMLxsAAAAJ&hl=en) and [Melissa Wasserman](https://scholar.google.com/citations?user=dIyMIUoAAAAJ&hl=en) for their paper:
+This page describes a data set on patent examiners who work at the US Patent and Trademark Office (USPTO), including raw data on the General Schedule (GS) grades of patent examiners who worked at the USPTO from 2000-2013. The data also includes a roster that links examiners' names to the art units[^1] they worked for from 1993-2014. This data was collected by [Michael Frakes](https://scholar.google.com/citations?user=6oqMLxsAAAAJ&hl=en) and [Melissa Wasserman](https://scholar.google.com/citations?user=dIyMIUoAAAAJ&hl=en) for their [paper](https://www.mitpressjournals.org/doi/abs/10.1162/REST_a_00605):
 
 > Frakes, Michael D., and Melissa F. Wasserman. “Is the Time Allocated to Review Patent Applications Inducing Examiners to Grant Invalid Patents? Evidence from Microlevel Application Data.” The Review of Economics and Statistics, vol. 99, no. 3, July 2017, pp. 550–63.
 
@@ -14,3 +14,19 @@ At the [US Patent and Trademark Office (USPTO)](https://www.uspto.gov/), patent 
 
 * [Is the Time Allocated to Review Patent Applications Inducing Examiners to Grant Invalid Patents? Evidence from Microlevel Application Data](https://www.mitpressjournals.org/doi/abs/10.1162/REST_a_00605)
 * [Crafting Intellectual Property Rights: Implications for Patent Assertion Entities, Litigation, and Innovation](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2838017)
+
+# Data files
+
+This data set includes several raw data files which can be processed into DTA files for use in analysis using Stata. The raw data files are:
+* examiners_first_year.dta&mdash;contains information on patent applications numbers and their associated examiners' first years at the USPTO
+* file_names_and_GS.dta&mdash;contains information on patent application numbers and general schedules of associated examiners at first office actions and dispositions of applications
+* PositionFactorGS13_15&mdash;contains information on position factors and signatory authority of examiners of GS13-15 from 2000-2014
+* Copy of examiner list.xlsx&mdash;roster of examiners from 1993-2014 with art unit information
+* Copy of _FOIA_1224_History_FY00-13&mdash;roster of examiners from 2000-2013 with General Schedule information; each year is represented by a seperate Excel sheet
+
+# Documentation
+
+There are two files that document this data:
+
+* frakes.pdf&mdash;documents email correspondence received with raw data from Michael Frakes
+* pgshom_rfqsoo_v2.doc&mdash;contains information on the position factor variable in PositionFactorGS13_15 from the data files
