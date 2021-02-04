@@ -16,15 +16,7 @@ The OOPD also provides incentives for sponsors to develop such products and admi
 
 # Data files
 
-The data is downloaded in XLS format from the [FDA](https://www.fda.gov/industry/designating-orphan-product-drugs-and-biological-products/instructions-searchable-designation-database) as described in the [data construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#data-construction) section below. This Excel file requires some manipulation to be combined with other drugs data.
-
-# Directory structure
-
-## Documentation
-
-## Data files
-
-The data downloaded from the FDA as described in the [data construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#data-construction) section is a drug-level data set in an XLS format. It includes drugs that have been designated as orphan drugs and/or approved for orphan indication. The data file includes the following variables:
+The data is downloaded in XLS format from the [FDA](https://www.fda.gov/industry/designating-orphan-product-drugs-and-biological-products/instructions-searchable-designation-database) as described in the [data construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#data-construction) section below. This Excel file requires some manipulation to be combined with other drugs data. The data includes drugs that have been designated as orphan drugs and/or approved for orphan indication. The data file includes the following variables:
 
 | Variable name     | Description |
 | ----------- | ----------- |
@@ -48,6 +40,10 @@ The data downloaded from the FDA as described in the [data construction](https:/
 | CF grid key| for FDA purposes only       |
 
 As mentioned in the [data construction](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orphan-Drugs-Data#data-construction) section, this original data file can be cleaned, filtered, and merged with other drugs data if needed.
+
+# Documentation
+
+* [Instructions for Searchable Designation Database (FDA)](https://www.fda.gov/industry/designating-orphan-product-drugs-and-biological-products/instructions-searchable-designation-database)
 
 # Data construction
 
