@@ -14,8 +14,6 @@ The Purple Book includes information on the biosimilarity or interchangeability 
 
 More information on biosimilar and interchangeable products can be found [here](https://www.fda.gov/drugs/therapeutic-biologics-applications-bla/biosimilars).
 
-# Related publications
-
 # Data files
 
 The data can be downloaded in CSV or XLSX format from the FDA's [Purple Book search page](https://purplebooksearch.fda.gov/downloads). The files are dated by month of release and each one contains the full Purple Book database as well as a section that separates out the products added or changed in that release.
