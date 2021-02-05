@@ -25,7 +25,7 @@ The raw data includes the following variables:
 | ----------- | ----------- |
 | N/R/U | flags products that are new or updated in the release; "N" represents newly approved products, "R" represents products added in the current release, and "U" represents updated products  |
 | applicant | name of applicant |
-| BLA number | Biologics License Application (BLA) number|
+| BLA number | Biologics License Application (BLA) number; Biologic License Application Submission Tracking Number|
 | proprietary name | brand name of the product |
 | proper name | generic name of the drug |
 | BLA type | approval type/pathway for Biologic License Application (BLA) |
@@ -56,4 +56,40 @@ The Purple Book data is available for download [here](https://purplebooksearch.f
 
 ## Summary of cleaning and preparation
 
+In order to transform the data from CSV to DTA format for analysis, we performed the following steps:
+1. For the CBER data, we read in the CSV data and simply rename the variables as desired before exporting to DTA.
+2. We read in the CDER data and drop unnecessary rows (e.g., extra heading rows).
+3. We rename the variables as needed and drop rows that contain variable names.
+4. Next it is important to understand how the data communicates biosimilarity. In the layout of the data, biosimilar products are on adjacent rows. The raw data has a column originally titled "INTERCHANGEABLE (I)/BIOSIMILAR (B)", where if observation `n` has a value of "B" for that variable it is biosimilar to the closest previous observation that does not have a value of "B" for that variable. Table 1 below shows a subset of the variables for a few observations to illustrate this.
+5. Instead of indicating biosimilarity by observations' orderings, we prefer to actually list the biosimilar product as a variable. We achieve this by taking the Biologic License Application Submission Tracking Number (BLA STN) identifier of the first occurring observation in a set of biosimilar products, and using that name to populate a variable we called "Interchangeable Biosimilar" for all other observations in the group. Table 2 below shows the result of applying this method to the observations from Table 1. To be precise, if an observation has a value of "B" for the Interchangeable/Biosimilar variable, populate that observation's "Interchangeable Biosimilar" field with the BLA STN of the closest previous observation that does **not** have a value of "B" for the Interchangeable/Biosimilar variable.This new variable allows us to define groups of biosimilar products.
+
+### Table 1
+
+|BLA STN | Product Name | Proprietary Name | Date of Licensure | Interchangeable/Biosimilar |
+|--------|--------------|------------------|-------------------|--------------------------------------|
+|125118|abatacept | Orencia | 12/23/05| |
+|...|...|...|...|...|
+|125057|adalimumab |	Humira |	12/31/02 | |
+|761058| adalimumab-adbm	| Cyltezo	| 8/25/17 | B|
+|761024| adalimumab-atto	| Amjevita	| 9/23/16 | B |
+|125427| ado-trastuzumab emtansine | 	Kadcyla |	2/22/13 | |
+|...|...|...|...|
+|761070|benralizumab |	Fasenra	| 11/14/17	| |		
+|125085| bevacizumab	| Avastin |	2/26/04	| |	
+|761028| bevacizumab-awwb| Mvasi	| 9/14/17 | B |
+
+### Table 2
+
+|BLA STN | Product Name | Proprietary Name | Date of Licensure | Interchangeable Biosimilar |
+|--------|--------------|------------------|-------------------|--------------------------------------|
+|125118|abatacept | Orencia | 12/23/05| |
+|...|...|...|...|...|
+|125057|adalimumab |	Humira |	12/31/02 | |
+|761058| adalimumab-adbm	| Cyltezo	| 8/25/17 | 125057|
+|761024| adalimumab-atto	| Amjevita	| 9/23/16 | 125057 |
+|125427| ado-trastuzumab emtansine | 	Kadcyla |	2/22/13 | 125057|
+|...|...|...|...|
+|761070|benralizumab |	Fasenra	| 11/14/17	| |		
+|125085| bevacizumab	| Avastin |	2/26/04	| |	
+|761028| bevacizumab-awwb| Mvasi	| 9/14/17 | 125085|
 
