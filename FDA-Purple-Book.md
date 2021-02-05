@@ -29,7 +29,7 @@ The raw data includes the following variables:
 | proprietary name | brand name of the product |
 | proper name | generic name of the drug |
 | BLA type | approval type/pathway for Biologic License Application (BLA) |
-| status | approval status of the drug (e.g., Rx, OTC, Disc[^1]) |
+| status | approval status of the drug (e.g., Rx, OTC, Disc<sup>[[1]](#footnote-1)</sup>) |
 | licensure | licensing status |
 | approval date | date of approval |
 | ref. product proper name | generic name of reference drug |
@@ -42,7 +42,7 @@ The raw data includes the following variables:
 
 Although not listed above, the data also includes dates of licensure and exclusivity, dosage and administration information, and more.
 
-[^1]: "Disc" may indicate discontinued products.
+<a name="footnote-1">[1]</a>:"Disc" may indicate discontinued products.
 
 # Documentation
 
