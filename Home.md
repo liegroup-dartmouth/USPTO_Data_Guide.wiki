@@ -1,4 +1,8 @@
-[This should probably be a table of contents for all our datasets. Could also have links to important reference sources, EG USPTO website, etc.]
+# Overview
+
+This wiki outlines several of the patent-related data sets published by the [US Patent and Trademark Office (USPTO)](https://www.uspto.gov/) and other government and private organizations that work with patent data. Our hope is that this information will make these data sets easier to use and combine with one another.
+
+# Contents
 
 * [FDA Orange Book](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book)&mdash;The US Food and Drug Administration's (FDA) _Orange Book_, also known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, lists patent and exclusivity information for products approved on the basis of safety and effectiveness by the FDA.
 
