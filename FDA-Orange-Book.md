@@ -1,7 +1,7 @@
 # Overview
-The USPTO Orange Book, also known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, lists products approved on the basis of safety and effectiveness by the US Food and Drug Administration (FDA). The files below contain patent and exclusivity tables for years 1985&ndash;2016 (no Orange Book was published in 1986). PDF versions of the Orange Books were obtained via a Freedom of Information Act (FOIA) request, and data from these PDF files was either hand-entered or parsed to create digital files. 
+The [US Patent and Trademark Office (USPTO)](https://www.uspto.gov/) Orange Book, also known as _Approved Drug Products with Therapeutic Equivalence Evaluations_, lists products approved on the basis of safety and effectiveness by the [US Food and Drug Administration (FDA)](https://www.fda.gov/home). The files below contain patent and exclusivity tables for years 1985&ndash;2016 (no Orange Book was published in 1986). PDF versions of the Orange Books were obtained via a [Freedom of Information Act (FOIA)](https://www.foia.gov/) request, and data from these PDF files was either hand-entered or parsed to create digital files. 
 
-The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/people/heidi-williams). Digitization of this data was supported by NIH P01AG005842, Project 8 and NIH R24 AG048059. It is requested that work using this data acknowledges this support.
+The USPTO maintains a [searchable version](https://www.accessdata.fda.gov/scripts/cder/ob/index.cfm) of the data in the Orange Book. This page documents a bulk data version of the Orange Book. The data was digitized by [Professor Heidi Williams](https://siepr.stanford.edu/people/heidi-williams). Digitization of this data was supported by NIH P01AG005842, Project 8 and NIH R24 AG048059. It is requested that work using this data acknowledges this support.
 
 # Related publications
 * [Evergreening, patent challenges, and effective market life in pharmaceuticals](https://www.sciencedirect.com/science/article/pii/S0167629612000057)
@@ -93,7 +93,7 @@ The retrieval methods as outlined above are summarized in Table 4.
 
 |Edition|Source|Entry method|Check/cross-check source|
 |---|---|---|---|
-|1985&ndash;1999|FOIA request|Hand-entry by DDD|Stata files hand-entered by Bhaven Sampat and Scott Hemphill from publicaly-available scans of Orange Books|
+|1985&ndash;1999|FOIA request|Hand-entry by DDD|Stata files hand-entered by Bhaven Sampat and Scott Hemphill from publicly-available scans of Orange Books|
 |2000&ndash;2004|FOIA request|Hand-entry by DDD|Parse computer-readable versions obtained from FDA via [Wayback Machine](http://archive.org/web)|
 |2005&ndash;2016|FOIA request|Parse|Random quality checks|
 
@@ -128,4 +128,3 @@ When create_final_data.do runs, it implements several sets of hand-corrections t
 * **products_to_add_exclusivity.xls**&mdash;The data entry firm failed to enter certain codes from 1985-2004 in the exclusivity data. This is a hand coded set of those observations to be appended to DDD's dataset.
 * **products_in_only_one_source_corrections.xls**&mdash;Some patents were present either only in the DDD data or only in the comparison data. products_only_in_one_source.xlsx contains a list of these, which are then manually corrected to match in this file.
 * **products_in_only_one_source_exclusivity_corrections.xls**&mdash;Some exclusivity records were present either only in the DDD data or only in the comparison data. products_only_in_one_source_exclusivity.xlsx contains a list of these, which are then manually corrected to match in this file.
-
