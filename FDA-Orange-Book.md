@@ -8,7 +8,7 @@ The USPTO maintains a [searchable version](https://www.accessdata.fda.gov/script
 
 # Data files
 
-This data set contains four data files intended for external use. All four files are located in the [clean data files](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#clean-data-files) section of the directory. As an example, we have reproduced a table from the Orange Book in Table 1 which we will reference throughout this section.
+This data set contains four data files intended for external use. All four files are located in the [clean data files](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#clean-data-files) section of the directory. As an example, we have reproduced a table from the Orange Book in [Table 1](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orange-Book#table-1) which we will reference throughout this section.
 
 ### Table 1
 
@@ -23,7 +23,7 @@ This data set contains four data files intended for external use. All four files
 
 The below table, found on page ADA 52 of the 2010 _Orange Book_, is an example of the information available in the Orange Book for the drug Avodart. The data includes the drug's application number (''N021319''), product number (''01''), active ingredient(s) (''Dutasteride''), and trade name (''Avodart''). Under the identifying information are listed three patents active in 2010 when the table was published, along with their expiration dates and any relevant patent codes. The meanings of these codes are available in [FDA_patent_use_codes.dta](https://github.com/gmoore016/USPTO_Data_Guide/wiki/Orange-Book#fda_patent_use_codesdta). 
 
-The three records in Table 1 would be digitized as in Table 2. The key variables are marked with asterisks: edition, application\_number, product\_number, patent\_number, use\_code, and ped\_extension. The first four--edition, application\_number, product\_number, and patent\_number--identify a patent associated with a particular drug in a particular _Orange Book_ edition. The variable use\_code is also needed to identify an observation, as sometimes a patent may have more than one code. Similarly, ped\_extension is needed to uniquely identify an observation as a patent may be listed both with and without a pediatric extension. 
+The three records in [Table 1](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orange-Book#table-1) would be digitized as in [Table 2](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orange-Book#table-2). The key variables are marked with asterisks: edition, application\_number, product\_number, patent\_number, use\_code, and ped\_extension. The first four--edition, application\_number, product\_number, and patent\_number--identify a patent associated with a particular drug in a particular _Orange Book_ edition. The variable use\_code is also needed to identify an observation, as sometimes a patent may have more than one code. Similarly, ped\_extension is needed to uniquely identify an observation as a patent may be listed both with and without a pediatric extension. 
 
 ### Table 2
 |edition*|active\_ingredient|trade\_name|application\_type|application\_number*|product\_number*|patent\_number*|use\_code*|ped\_extension*|patent\_expiration|DS|DP|delist\_requested|
@@ -38,7 +38,7 @@ This file includes three variables: edition, use\_code, and use\_code\_desc. The
 
 ## FDA_drug_exclusivity.dta
 
-The exclusivity information visible in Table 1 would be recorded into this data file as shown in Table 3. Key variables are marked with asterisks: edition, application\_number, product\_number, exclusivity\_code, and exclusivity\_expiration. Expiration date is a key variable because it is possible for a single drug to be granted exclusivity multiple times; for example, a combination drug consisting of two New Chemical Entities (NCEs) may be entitled to two NCE exclusivities. The constructed variable observation\_count records how many times a combination of key variables appears for a drug product in the raw data. This is almost always "1", but sometimes it is higher as the same exclusivity codes with the same expiration dates are sometimes listed multiple times for a drug product.  The FDA explained to us that this is because a single drug may receive multiple grants of the same exclusivity, and those exclusivity periods may end on the same date.
+The exclusivity information visible in Table 1 would be recorded into this data file as shown in [Table 3](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orange-Book#table-3). Key variables are marked with asterisks: edition, application\_number, product\_number, exclusivity\_code, and exclusivity\_expiration. Expiration date is a key variable because it is possible for a single drug to be granted exclusivity multiple times; for example, a combination drug consisting of two New Chemical Entities (NCEs) may be entitled to two NCE exclusivities. The constructed variable observation\_count records how many times a combination of key variables appears for a drug product in the raw data. This is almost always "1", but sometimes it is higher as the same exclusivity codes with the same expiration dates are sometimes listed multiple times for a drug product.  The FDA explained to us that this is because a single drug may receive multiple grants of the same exclusivity, and those exclusivity periods may end on the same date.
 
 ### Table 3
 |edition*|active\_ingredient|trade\_name|application\_type|application\_number*|product\_number*|exclusivity\_code*|exclusivity\_expiration*|observation\_count|
@@ -87,7 +87,7 @@ The data files were constructed using the highest quality sources available for 
 
 PDFs published between 1985 and 2004 were not able to be parsed automatically, and so were sent to a data entry firm, Digital Data Divide (DDD). We confirmed these results against the data files generously provided by Bhavan Sampat and Scott Hemphill which were hand-entered from publicly-available editions of the Orange Book.
 
-The retrieval methods as outlined above are summarized in Table 4.
+The retrieval methods as outlined above are summarized in [Table 4](https://github.com/liegroup-stanford/USPTO_Data_Guide/wiki/FDA-Orange-Book#table-4).
 
 ### Table 4
 
