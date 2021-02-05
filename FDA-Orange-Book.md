@@ -5,6 +5,7 @@ The USPTO maintains a [searchable version](https://www.accessdata.fda.gov/script
 
 # Related publications
 * [Evergreening, patent challenges, and effective market life in pharmaceuticals](https://www.sciencedirect.com/science/article/pii/S0167629612000057)
+* [Orange Book patent and exclusivity data - 1985-2016](https://www-nber-org.stanford.idm.oclc.org/research/data/orange-book-patent-and-exclusivity-data-1985-2016)
 
 # Data files
 
