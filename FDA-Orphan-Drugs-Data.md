@@ -6,7 +6,7 @@ Orphan status can be granted via the Orphan Drug Designation Program to drugs an
 
 The Orphan Drug Designation Program is overseen by the FDA [Office of Orphan Products Development](https://www.fda.gov/about-fda/office-clinical-policy-and-programs/office-orphan-products-development) (OOPD). The OOPD "evaluates data submissions from sponsors to identify and designate products as promising for rare disease and to further advance scientific development of such promising medical products" ([FDA, 2019](https://www.fda.gov/about-fda/office-clinical-policy-and-programs/office-orphan-products-development)). The Orphan Drug status of a product does not affect standard regulations and processes for market approval ([FDA](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/designating-orphan-product-drugs-and-biological-products)).
 
-The OOPD also provides incentives for sponsors to develop such products and administers extramural grants programs. The [Orphan Products Grants Program](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/orphan-products-grants-program) provides funding for clinical trials and natural history studies to support the development of medical products that address rare diseases. Seventy products have received marketing approval after receiving support from the Grants Program for clinical trials ([FDA, 2020](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/orphan-products-grants-program)). More information about the Orphan Products Grants Program is available [here](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/about-orphan-products-grants).
+The OOPD also provides incentives for sponsors to develop such products and administers extramural grants programs. The [Orphan Products Grants Program](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/orphan-products-grants-program) provides funding for clinical trials and natural history studies to support the development of medical products that address rare diseases. Seventy products have received marketing approval after receiving support from the Grants Program for clinical trials ([FDA, 2020](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/orphan-products-grants-program)). More information about the Orphan Products Grants Program is available from the FDA [here](https://www.fda.gov/industry/developing-products-rare-diseases-conditions/about-orphan-products-grants).
 
 # Related publications
 * [The Orphan Drug Act at 35: Observations and an Outlook for the Twenty-First Century](https://www.journals.uchicago.edu/doi/full/10.1086/699934?journalCode=ipe)
@@ -59,11 +59,13 @@ In order to prepare the downloaded Excel file for analysis, there are a few help
 2. Trim excess characters off of string variables.
 3. Format variable names to your liking.
 
+# Combining with other data
+
 The Orphan Drugs data may be more useful if combined with drugs@FDA data. Merging the data sets requires the following steps:
 
-1. From the drugs@FDA products data, keep one drug for each New Drug Application (NDA). If an NDA has a reference drug, keep that one as it will have the most accurate active ingredient information. If there is no reference drug, keep a random product. This should produce a data set with unique observations identified by application number.
-2. Get approval type and date data from drugs@FDA and merge it onto the NDA data set.
-3. From the cleaned FDA orphan drugs data prepared earlier, keep those that have an FDA approval status of "Approved for Orphan Indication". In order to merge with the drugs@FDA data, format active ingredient, drug name, action date, and designation date to be consistent between the two data sources.
-4. Merge the orphan drugs data with the prepared drugs@FDA data.
+1. From the drugs@FDA products data, keep one drug for each New Drug Application (NDA). If an NDA has a reference drug, keep that one as it will have the most accurate active ingredient information. If there is no reference drug, keep a random product. This should produce a data set with unique observations identified by application number (the NDA data set).
+2. Get approval type and date data from supplement applications in drugs@FDA and merge them onto the NDA data set using application numbers.
+3. From the cleaned FDA orphan drugs data, keep observations that have an FDA approval status of "Approved for Orphan Indication". In order to merge with the drugs@FDA data, format active ingredient, drug name, action date, and designation date to be consistent between the two data sources.
+4. Merge the orphan drugs data with the prepared drugs@FDA data on active ingredients, drug names, and approval dates.
 
 
