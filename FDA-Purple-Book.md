@@ -93,3 +93,9 @@ In order to transform the data from CSV to DTA format for analysis, we performed
 |125085| bevacizumab	| Avastin |	2/26/04	| |	
 |761028| bevacizumab-awwb| Mvasi	| 9/14/17 | 125085|
 
+# Combining with other data sources
+
+The key variables in the Purple Book data that may be useful when merging with other drugs data are:
+* BLA number (numeric, 5--6 digits)
+* proprietary and proper drug names (text)
+* approval date (D/M/Y)
