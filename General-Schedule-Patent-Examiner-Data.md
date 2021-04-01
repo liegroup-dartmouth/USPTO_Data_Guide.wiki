@@ -17,16 +17,65 @@ At the [US Patent and Trademark Office (USPTO)](https://www.uspto.gov/), patent 
 
 # Data files
 
-This data set includes several raw data files which can be processed into DTA files for use in analysis using Stata. The raw data files are:
-* examiners_first_year.dta&mdash;contains information on patent applications numbers and their associated examiners' first years at the USPTO
-* file_names_and_GS.dta&mdash;contains information on patent application numbers and general schedules of associated examiners at first office actions and dispositions of applications
-* PositionFactorGS13_15&mdash;contains information on position factors and signatory authority of examiners of GS13-15 from 2000-2014
-* Copy of examiner list.xlsx&mdash;roster of examiners from 1993-2014 with art unit information
-* Copy of _FOIA_1224_History_FY00-13&mdash;roster of examiners from 2000-2013 with General Schedule information; each year is represented by a seperate Excel sheet
+This data set includes several raw data files, some of which can be processed into DTA files for use in analysis using Stata. The raw data files are:
+
+## examiners_first_year.dta
+This file contains information on patent applications numbers and their associated examiners' first years at the USPTO.
+| Variable      | Description |
+| ----------- | ----------- |
+| file_name      | patent application number       |
+| first_year2   | application examiner's first year at USPTO, left censored at 1992  |
+
+## file_names_and_GS.dta
+This file contains information on patent application numbers and general schedules of associated examiners at first office actions and dispositions of applications. This is a pre-processed version of the raw data shared by Michael Frakes.
+| Variable      | Description |
+| ----------- | ----------- |
+| file_name      | patent application number       |
+| grade   | grade level at time of application disposition  |
+| exam | name of patent examiner|
+|grade_foa| grade level at time of first office action |
+|grade_alt| alternative grade level at time of application disposition (splitting out different types of GS-13s)|
+|flag_redocket| flag indicating that the application had a redocketing event to a new examiner (exam indicates final examiner) |
+|grade_foa_alt| alternative grade level at time of first office action (splitting out different types of GS-13s) |
+
+## PositionFactorGS13_15
+This file contains information on position factors and signatory authority of examiners of GS13-15 from 2000-2014.
+| Variable | Description|
+|------|------|
+|FK_SWPP_FK_SWFY_NO| year |
+|DN_EXMR_WRKR_NAME_TX| examiner name |
+|DN_WOR_ROLE_CD| role |
+| DN_GRD_CD | examiner grade<sup>[[1]](#footnote-1)</sup>)|
+| DN_SWPF_NO | position_factor |
+
+<a name="footnote-1">[1]</a>:In this table, the only examiner grades represented are 13 and 15. This differentiates between partial (13) and full (15) signatory authority. The USPTO lists some of the distinctions between these authorities [here](https://www.uspto.gov/web/offices/pac/mpep/s1005.html).
+
+## Copy of examiner list.xlsx
+This file is the roster of examiners from 1993-2014 with art unit information.
+| Variable | Description|
+|------|------|
+|FK_SWPP_FK_SWFY_NO| year |
+|DN_GAU_OU_CD| art unit<sup>[[2]](#footnote-2)</sup> |
+|DN_EXMR_WRKR_NAME_TX| examiner name|
+
+<a name="footnote-2">[2]</a>: Art units are staff units within the USPTO. Each one is responsible for a cluster of related patent topics.
+
+## Copy of _FOIA_1224_History_FY00-13
+
+This file is a roster of examiners from 2000-2013 with General Schedule information; each year is represented by a seperate Excel sheet.
+| Variable| Description|
+|-----|-----|
+|Employee Full Name | Examiner name |
+|Fiscal Year|year|
+|Pay Plan Code| code representing the pay plan of the employee, "GS" indicates General Schedule<sup>[[3]](#footnote-3)</sup>|
+|Grade | examiner grade|
+
+
+<a name="footnote-3">[3]</a>: For more on USPTO examiner salaries and the General Schedule, see the USPTO [examiner brochure](https://www.uspto.gov/sites/default/files/documents/Examiner%20brochure%202020%2011x17%20printable_NEW%20salary%20table.pdf).
 
 # Documentation
 
 There are two files that document this data:
 
-* frakes.pdf&mdash;documents email correspondence received with raw data from Michael Frakes
+* frakes.pdf&mdash;documents email correspondence received with raw data from Michael Frakes, includes details on pre-processed files
 * pgshom_rfqsoo_v2.doc&mdash;contains information on the position factor variable in PositionFactorGS13_15 from the data files
