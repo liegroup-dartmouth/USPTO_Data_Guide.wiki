@@ -77,8 +77,8 @@ This file is a roster of examiners from 2000-2013 with General Schedule informat
 
 There are two files that document this data:
 
-* frakes.pdf&mdash;documents email correspondence received with raw data from Michael Frakes, includes details on pre-processed files
-* pgshom_rfqsoo_v2.doc&mdash;contains information on the position factor variable in PositionFactorGS13_15 from the data files
+* frakes.pdf&mdash;documents email correspondence received with raw data from Michael Frakes, includes details on pre-processed files including more detailed variable definitions and how they were constructed
+* pgshom_rfqsoo_v2.doc&mdash;contains information on the position factor variable in PositionFactorGS13_15 from the data files. This document has very detailed information on how patent examiner careers progress, the definitions of grades, and the patent examination process.
 
 # Combining with other data sets
 
