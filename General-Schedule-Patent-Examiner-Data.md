@@ -10,6 +10,8 @@ This page describes a data set on patent examiners who work at the US Patent and
 
 At the [US Patent and Trademark Office (USPTO)](https://www.uspto.gov/), patent examiners examine patent applications for claims of new inventions. These examiners are tasked with determining patentability based on USPTO policies and judicial precedent. Patent examiners review applications to determine compliance with formatting and legal requirements, the scope of the invention being claimed, and the existence of similar earlier inventions before reaching a conclusion about the invention's patentability ([USPTO](https://www.uspto.gov/patents-getting-started/patent-process-overview#step6)).
 
+Patent examiners are assigned grades according to the General Schedule (GS) pay scale for federal employees ([USPTO](https://www.uspto.gov/jobs/become-patent-examiner#:~:text=Most%20agencies%20use%20the%20General,range%20is%20%2457%2C071%20to%20%2486%2C601.)). Grades determine examiners' salaries as well as their assigned expectancy (also known as their production goal). An examiner's assigned expectancy is the average amount of time they are expected to spend examining an application from First Action to Final Disposal, and is determined by the examiner's grade and the technology being examined. More complex technologies are expected to take longer, and patent examiners with higher grades (generally related to ore experience) are expected to review applications faster.
+
 # Related publications
 
 * [Is the Time Allocated to Review Patent Applications Inducing Examiners to Grant Invalid Patents? Evidence from Microlevel Application Data](https://www.mitpressjournals.org/doi/abs/10.1162/REST_a_00605)
@@ -45,20 +47,18 @@ This file contains information on position factors and signatory authority of ex
 |FK_SWPP_FK_SWFY_NO| year |
 |DN_EXMR_WRKR_NAME_TX| examiner name |
 |DN_WOR_ROLE_CD| role |
-| DN_GRD_CD | examiner grade<sup>[[1]](#footnote-1)</sup>)|
+| DN_GRD_CD | examiner grade<sup>[[2]](#footnote-2)</sup>)|
 | DN_SWPF_NO | position_factor |
 
-<a name="footnote-1">[1]</a>:In this table, the only examiner grades represented are 13 and 15. This differentiates between partial (13) and full (15) signatory authority. The USPTO lists some of the distinctions between these authorities [here](https://www.uspto.gov/web/offices/pac/mpep/s1005.html).
+<a name="footnote-2">[2]</a>:In this table, the only examiner grades represented are 13 and 15. This differentiates between partial (13) and full (15) signatory authority. The USPTO lists some of the distinctions between these authorities [here](https://www.uspto.gov/web/offices/pac/mpep/s1005.html).
 
 ## Copy of examiner list.xlsx
 This file is the roster of examiners from 1993-2014 with art unit information.
 | Variable | Description|
 |------|------|
 |FK_SWPP_FK_SWFY_NO| year |
-|DN_GAU_OU_CD| art unit<sup>[[2]](#footnote-2)</sup> |
+|DN_GAU_OU_CD| art unit<sup>[[1]](#footnote-1)</sup> |
 |DN_EXMR_WRKR_NAME_TX| examiner name|
-
-<a name="footnote-2">[2]</a>: Art units are staff units within the USPTO. Each one is responsible for a cluster of related patent topics.
 
 ## Copy of _FOIA_1224_History_FY00-13
 
