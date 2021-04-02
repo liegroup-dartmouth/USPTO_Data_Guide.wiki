@@ -79,3 +79,9 @@ There are two files that document this data:
 
 * frakes.pdf&mdash;documents email correspondence received with raw data from Michael Frakes, includes details on pre-processed files
 * pgshom_rfqsoo_v2.doc&mdash;contains information on the position factor variable in PositionFactorGS13_15 from the data files
+
+# Combining with other data sets
+
+To combine the GS Patent Examiner data with other data sources, you will most likely want to link observations based on patent application numbers. According to the [USPTO](https://www.uspto.gov/patents/apply/filing-online/tps-info-application-number#:~:text=An%20Application%20Number%20is%20a,is%20assigned%20by%20the%20USPTO.), "An Application Number is a unique identifier for the application which includes a two digit series code followed by a six digit serial number which is assigned by the USPTO."
+
+If you are linking observations within the patent examiner data, you may want to use examiner names and first years at the USPTO to connect observations related to the same patent examiner.
