@@ -17,6 +17,12 @@ The presence of check digits may cause a merge failure if you are combining diff
 
 # Classification systems
 
+The USPTO has followed several different patent classification systems since its origin. The USPTO lists the two different systems it has used [here](https://www.uspto.gov/patents/search/classification-standards-and-development): the [Cooperative Patent Classification (CPC)](https://www.cooperativepatentclassification.org/index) and United States Classification (USPC). Some data on US patents also includes [International Patent Classification (IPC)](https://www.wipo.int/classifications/ipc/en/) codes. 
+
+Depending on the data set, these classification codes may be split into different components or concatenated into a single variable. Sometimes this varies even within a data set depending on the patents' years of issue.
+
+You can look up USPC and CPC code definitions and equivalencies with the USPTO [lookup tool](https://www.uspto.gov/web/patents/classification/).
+
 # Withdrawn patents
 
 Some of the patent data sets include patents that have been withdrawn while others exclude them. Withdrawn patents can be looked up by number in the [USPTO online search tool](https://patft.uspto.gov/netahtml/PTO/srchnum.htm) but the resulting page will have no information other than the withdrawn patent number and the issue date. According to the [USPTO](https://www.uspto.gov/web/offices/pac/mpep/s1308.html), https://www.uspto.gov/patents/search/withdrawn-patent-numberspatents can be withdrawn at the initiative of either the USPTO or the patent applicant.
